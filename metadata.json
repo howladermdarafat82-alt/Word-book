@@ -1,0 +1,6 @@
+{
+  "name": "শব্দকোষ (Lisan - Arabic/English-Bangla Dictionary)",
+  "description": "Personal Arabic and English to Bangla dictionary & vocabulary tracker with Gemini AI translation, Room database persistence, audio TTS, flashcards, spaced repetition, and category tags.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
